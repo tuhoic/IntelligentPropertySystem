@@ -1,0 +1,39 @@
+# Node.js
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+env.bak/
+env/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Static & Mock Data (Non-essential for repo)
+smart_property_backend/data/generated_mock_orders.json
+smart_property_backend/static/audio/order_audio_*.mp3
+smart_property_backend/static/uploads/upload_*
+smart_property_backend/temp_generate_long.py
+
+# Editor
+.vscode/
+.idea/
+.DS_Store
+.trae/
+*.swp
+*.swo
+
+# Project specific
+.env
